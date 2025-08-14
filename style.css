@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(to right,red,blue);
+    text-align: center;
+}
+h1 {
+    color: rgba(0,0,0,0.4);
+    font-size: 3rem;
+    font-family: fantasy;
+    letter-spacing: .3rem;
+    margin: 8rem 0 4rem 0;
+}
+
+button {
+    padding: .5rem 1rem;
+    background-color: black;
+    color: white;
+    margin: 0.5rem;
+    display: flex;
+    transform:translateX(70rem) 
+    translateY(-15rem);
+}
